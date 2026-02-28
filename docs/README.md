@@ -1,12 +1,41 @@
-🌿 GreenGuard Anomaly AIIndustrial Process Monitoring & Early Warning SystemGreenGuard AI ek comprehensive anomaly detection system hai jo industrial sensor data ka use karke process excursions ko jaldi identify karta hai. Iska goal machine failures ko rokna aur proactive maintenance ko enable karna hai taaki industrial efficiency bani rahe.🚀 Key HighlightsHybrid Detection Engine: Statistical methods (Z-score) aur Deep Learning (LSTM, Autoencoders) ka combination.Early Warning Capability: Anomaly hone se 48 ghante pehle alerts trigger karne ki shamta.Gemini-Powered Insights: Google Gemini AI integrated hai jo complex sensor reports ko human-readable summary mein convert karta hai.Production-Ready Architecture: Modular Python code jo asaan se kisi bhi industrial pipeline mein fit ho sakta hai.🏗️ System ArchitectureGreenGuard ko do tareekon se use kiya ja sakta hai:Exploratory Mode: Anomaly_Detection_Pipeline.ipynb ke zariye data science workflow ko samajhne aur visualize karne ke liye.Production Mode: Modular script main.py ke zariye automated monitoring aur reporting ke liye.Modular StructureModuleResponsibilityconfig.pyCentralized hyperparameter management.ml_detection.pyIsolation Forest, Autoencoders, aur LSTM implementation.early_detection.pyIdentification of early warning signs in sensor data.visualization.pyAutomated generation of PNG reports and dashboards.🛠️ Getting Started1. Environment SetupBash# Clone the repository
-git clone https://github.com/Aashiskr/GreenGuard-Anomaly-AI.git
+# 🌿 GreenGuard Anomaly AI
+### **Industrial Process Monitoring & Early Warning System**
+
+[![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-2.20+-orange.svg)](https://tensorflow.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-1.54+-red.svg)](https://streamlit.io/)
+[![Gemini AI](https://img.shields.io/badge/GenAI-Gemini--Pro-purple.svg)](https://ai.google.dev/)
+
+---
+
+## 📌 Project Overview
+**GreenGuard AI** ek advanced anomaly detection system hai jo industrial sensor data ka analysis karta hai. Iska main maqsad machine mein aane wali gadbad (excursions) ko **48 ghante pehle** identify karna hai taaki proactive maintenance ho sake.
+
+---
+
+## 🚀 Key Features
+- **Multi-Model Ensemble**: Isolation Forest, Autoencoders, aur LSTM forecasting ka use karke high accuracy alerts.
+- **Early Warning Analysis**: Sensor data ko 48-hour window mein analyze karke aane wale khatre ka rank batata hai.
+- **Gemini Chat Agent**: Google Gemini AI se powered agent jo reports summarize karta hai aur real-time insights deta hai.
+- **Interactive Dashboards**: Streamlit based UI jahan live data aur anomaly scores dekhe ja sakte hain.
+
+---
+
+## 🏗️ Architecture & Best Practices
+System ko modular banaya gaya hai taaki ye industry standards par khara utre:
+
+| File | Purpose |
+| :--- | :--- |
+| `config.py` | Centralized hyperparameter aur thresholds management. |
+| `ml_detection.py` | Implementation of advanced ML models like LSTM and Autoencoders. |
+| `visualization.py` | Generation of time-series plots aur anomaly score dashboards. |
+| `main.py` | Automated production pipeline execution. |
+
+---
+
+## 🛠️ Installation & Setup
+
+### 1. Repository Setup
+```bash
+git clone [https://github.com/Aashiskr/GreenGuard-Anomaly-AI.git](https://github.com/Aashiskr/GreenGuard-Anomaly-AI.git)
 cd GreenGuard-Anomaly-AI
-
-# Create virtual environment
-python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
-
-# Install dependencies
-pip install -r requirements.txt
-2. Configurationconfig.py file mein jaakar apni Gemini API Key aur sensor thresholds set karein.3. Run the DashboardBashstreamlit run app.py
-📊 Pipeline WorkflowData Ingestion: Loading industrial CSV logs and quality assessment.Feature Engineering: Rolling statistics aur residuals generation.Anomaly Detection: Multi-model ensemble scoring (Statistical + ML).Reporting: Automated generation of anomaly_detection_report.md in the output/ directory.📈 Visual OutputsSystem automatically generate karta hai:Time Series Plots: Highlighting anomaly periods.Score Dashboards: Individual model scores vs ensemble results.Markdown Reports: Detailed insights ready for stakeholders.🤝 Developed ByAshish KumarB.Tech CSE (Data Science) Student at Shobhit UniversityIntern at INNextInPython & AI Enthusiast
